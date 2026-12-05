@@ -3,49 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>最近の私を形作っているゲームたち</title>
+  <title>My Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <h1>My aion2 link</h1>
-  <div class="category-buttons">
-    <button onclick="filterCards('all')">すべて</button>
-    <button onclick="filterCards('攻略')">攻略</button>
-    <button onclick="filterCards('動画')">動画</button>
-    <button onclick="filterCards('その他')">その他</button>
-  <p>
-    <img src="./rank1sorcerer.png">
-  </p>
-  <p>
-  <div class="card-container">
 
-    <div class="project-card" data-category="動画" onclick="location.href='https://www.youtube.com/@m1lti/featured'">
-      <h3>My youtube</h3>
-      <img src="./youtubeicon.png" width="100">
+  <!-- ヘッダー -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">MY PORTFOLIO</a>
+
+      <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#works">WORKS</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="project-card" data-category="攻略" onclick="location.href='https://questlog.gg/aion-2/ja/character-builder/SpringOfSharpPurity'">
-      <h3>My questlog</h3>
-    </div>
+  <main>
 
-    <div class="project-card" data-category="攻略" onclick="location.href='https://aion2index.com/c/as/yustiel/Nyx'">
-      <h3>My AION index</h3>
-    </div>
+    <!-- メイン -->
+    <section class="hero">
+      <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+      <h1>My Portfolio</h1>
+      <h2>自分の興味と制作物を紹介する場所。</h2>
+      <p class="hero-text">
+        学習したことや、趣味で取り組んでいることをまとめています。
+      </p>
+      <a href="#works" class="main-button">VIEW WORKS →</a>
+    </section>
 
-  </div>
-  <h1>League of legends link</h1>
-  <div class="card-container">
+    <section id="about" class="section">
+      <p class="section-label">ABOUT</p>
+      <h2>私について</h2>
 
-    <div class="project-card" data-category="その他" onclick="location.href='https://www.deeplol.gg/summoner/jp/Jester-labs'">
-      <h3>My profile</h3>
-    </div>
+      <div class="about-content">
+        <p>
+          趣味：アニメ、ゲーム、漫画<br>
+          興味のある分野：プログラミング、ゲーム制作
+        </p>
+      </div>
+    </section>
 
-    <div class="project-card" data-category="攻略" onclick="location.href='https://lolalytics.com/ja/'">
-      <h3>LOLalytics.com</h3>
-    </div>
-  </div>
-  </p>
-  <script src='script.js'></script>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <p class="section-label">SKILLS</p>
+      <h2>学習している技術</h2>
+
+      <div class="skills-container">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Scala</div>
+        <div class="skill-card">Python</div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="section">
+      <p class="section-label">WORKS</p>
+      <h2></h2>
+      <p class="section-description">
+        これまでに制作したWebページやプログラムを紹介します。
+      </p>
+
+      <div class="works-container">
+
+        <a href="works/games.html" class="work-card">
+          <div class="work-image">
+            <span>GAME</span>
+          </div>
+
+          <div class="work-info">
+            <p class="work-category">HTML / CSS / JavaScript</p>
+            <h3>最近の自分の人生を形作っているゲーム</h3>
+            <p>
+              最近プレイしているゲームの攻略サイトや動画などをまとめたWebページ。
+            </p>
+            <span class="work-link">VIEW PROJECT →</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
 </body>
 </html>
+
 
