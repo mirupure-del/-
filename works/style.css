@@ -1,0 +1,130 @@
+
+/* 全体設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101116;
+    color: #ffffff;
+    font-family: Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    padding: 30px;
+}
+
+/* タイトル */
+h1 {
+    color: #8edcff;
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #30333f;
+    padding-bottom: 15px;
+}
+
+/* プロフィール画像 */
+body > p img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* カテゴリボタン */
+.category-buttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.category-buttons button {
+    padding: 9px 22px;
+    border: 1px solid #30333f;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #1b1e29;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.category-buttons button:hover {
+    background-color: #8edcff;
+    color: #101116;
+    border-color: #8edcff;
+}
+
+/* カード一覧 */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* 個別カード */
+.project-card {
+    padding: 25px;
+    border-radius: 12px;
+    background-color: #1b1e29;
+    border: 1px solid #30333f;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    background-color: #252c3a;
+    border-color: #8edcff;
+    box-shadow: 0 5px 20px rgba(142, 220, 255, 0.08);
+}
+
+/* カード内 */
+.project-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.project-card img {
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .category-buttons {
+        gap: 8px;
+    }
+
+    .category-buttons button {
+        padding: 8px 16px;
+    }
+}
+
+.link-link {
+    display: inline-block;
+    color: #8edcff;
+    margin-top: 20px;
+    font-size: 13px;
+}

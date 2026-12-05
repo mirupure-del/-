@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    今年の私を形作っているゲームたち
+  </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>MY fovarite games</h1>
+
+  <p>
+    <img src="./rank1sorcerer.png">
+  </p>
+
+  <div class="category-buttons">
+    <button onclick="filterCards('all')">すべて</button>
+    <button onclick="filterCards('攻略')">攻略</button>
+    <button onclick="filterCards('動画')">動画</button>
+    <button onclick="filterCards('その他')">その他</button>
+  <p>
+
+  <div class="card-container">
+
+    <div class="project-card" data-category="動画" onclick="location.href='https://www.youtube.com/@m1lti/featured'">
+      <h3><img src="./youtubeicon.png" width="50">My youtube</h3>
+      <span class="link-link">VIEW PROJECT →</span>
+    </div>
+
+    <div class="project-card" data-category="攻略" onclick="location.href='https://questlog.gg/aion-2/ja/character-builder/SpringOfSharpPurity'">
+      <h3>My questlog</h3>
+      <span class="link-link">VIEW PROJECT →</span>
+    </div>
+
+    <div class="project-card" data-category="攻略" onclick="location.href='https://aion2index.com/c/as/yustiel/Nyx'">
+      <h3>My AION index</h3>
+      <span class="link-link">VIEW PROJECT →</span>
+    </div>
+
+    <div class="project-card" data-category="その他" onclick="location.href='https://www.deeplol.gg/summoner/jp/Jester-labs'">
+      <h3>My profile</h3>
+      <span class="link-link">VIEW PROJECT →</span>
+    </div>
+
+    <div class="project-card" data-category="攻略" onclick="location.href='https://lolalytics.com/ja/'">
+      <h3>LOLalytics.com</h3>
+      <span class="link-link">VIEW PROJECT →</span>
+    </div>
+  </div>
+  <script src='script.js'></script>
+</body>
+</html>
