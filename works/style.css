@@ -1,5 +1,4 @@
-
-/* 全体設定 */
+/* 全体 */
 * {
     margin: 0;
     padding: 0;
@@ -23,7 +22,6 @@ h1 {
     padding-bottom: 15px;
 }
 
-/* プロフィール画像 */
 body > p img {
     max-width: 100%;
     height: auto;
@@ -31,7 +29,7 @@ body > p img {
     margin-bottom: 20px;
 }
 
-/* カテゴリボタン */
+/* カテゴリ */
 .category-buttons {
     display: flex;
     flex-direction: row;
@@ -57,7 +55,7 @@ body > p img {
     border-color: #8edcff;
 }
 
-/* カード一覧 */
+/* カード */
 .card-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
